@@ -4,7 +4,7 @@ How closely do probabilistic forecasts match the returns that followed? This ope
 
 The toolkit repeats the comparison at successive starting dates and reports which horizons your data support. It uses the standardized continuous ranked probability score (CRPS) described in [Adaptive Forecasting of Asset and Portfolio Returns](https://simfol.io/research/simfolio-forecasting-methodology-white-paper.pdf) (PDF, Simfolio sign-in required). Lower scores indicate a closer match. You can also compare models in pairs by resampling groups of starting quarters.
 
-The [methodology page](https://simfol.io/methodology#default-model) summarizes Simfolio’s historical study. This repository contains the evaluation tools. The study’s data, fitted models, benchmarks and results are separate.
+The [methodology page](https://simfol.io/methodology#frontier-model) summarizes the historical study of Frontier, Simfolio’s proprietary forecasting model. This repository contains the evaluation tools. The study’s data, fitted models, benchmarks and results are separate.
 
 ## Evaluate your forecasts
 
